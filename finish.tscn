@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cf8evge778de6"]
+
+[ext_resource type="Texture2D" uid="uid://b7cm0rnxrsw67" path="res://trophy_transparent.png" id="1_yp4eo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5jpoa"]
+size = Vector2(110, 115)
+
+[node name="Finish" type="Area2D" unique_id=1766425794]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=568929236]
+texture = ExtResource("1_yp4eo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=647266388]
+position = Vector2(0, 9.5)
+shape = SubResource("RectangleShape2D_5jpoa")
